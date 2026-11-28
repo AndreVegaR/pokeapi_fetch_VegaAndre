@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Handlee&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    background-color: rgb(89, 89, 222);
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-family: 'Roboto', sans-serif;
+    color: white;
+}
+
+#pokemon-container {
+    background-color: #ef5350;
+    border-radius: 40px;
+    margin: 30px auto;
+    max-width: 350px;
+    padding: 25px;
+}
+
+img {
+    width: 150px;
+    height: 150px;
+    border-radius: 100px;
+    border-radius: 50%;
+    background-color: white;
+}
